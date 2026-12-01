@@ -6,7 +6,11 @@
 [![Redis](https://img.shields.io/badge/Redis-8%20%2B%20Redisson-red.svg?style=flat-square&logo=redis)](https://redis.io/)
 [![Kafka](https://img.shields.io/badge/Apache%20Kafka-4.3%20%2B%20DLT-black.svg?style=flat-square&logo=apachekafka)](https://kafka.apache.org/)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED.svg?style=flat-square&logo=docker)](https://www.docker.com/)
+[![OpenAPI](https://img.shields.io/badge/OpenAPI-3.1.0-6BA539.svg?style=flat-square&logo=openapiinitiative)](./postman/specs/quickbite-api.yaml)
+[![Postman](https://img.shields.io/badge/Postman-4%20Portal%20Collections-FF6C37.svg?style=flat-square&logo=postman)](./postman/exports)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+
+> **Frontend-ready Food Delivery REST API (`156` endpoints)** with an [**OpenAPI 3.1.0 specification**](./postman/specs/quickbite-api.yaml) and **4 role-based [Postman collections](./postman/exports)** (Customer, Restaurant Owner, Delivery Agent, Admin) — ready to integrate with **React, Next.js, Vue, Flutter, and mobile frontends** via RS256 JWT auth, hybrid cookie/body refresh tokens, Razorpay payments, PostGIS geo-search, and real-time driver dispatch.
 
 QuickBite is an enterprise-grade, cloud-native food ordering, restaurant management, and hyper-local delivery backend. Built using a **Domain-Driven Vertical Slice Architecture** on **Java 25** and **Spring Boot 4.1.0**, the platform leverages **PostgreSQL (PostGIS)** for spatial queries, **Redis (Redisson)** for distributed locking and real-time geospatial driver tracking, and **Apache Kafka** for cross-domain event choreography.
 
