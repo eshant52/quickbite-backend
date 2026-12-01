@@ -57,9 +57,9 @@ Welcome to the QuickBite Backend technical documentation directory. This collect
 
 ### Operations & Setup
 - [**AWS Deployment Guide (`deployment.md`)**](deployment.md)
-  - End-to-end ECS Express Mode (Fargate `arm64`) deployment: VPC/security groups, RDS PostGIS, ElastiCache, MSK IAM, S3, ECR, SSM secrets.
-  - Exact IAM roles/policies (task execution, task, infrastructure, GitHub OIDC deploy role).
-  - Field-by-field Express Mode wizard values, environment variables, CI/CD alignment, verification, and troubleshooting.
+  - End-to-end ECS Express Mode (Fargate `arm64`, 1 vCPU / 2 GB RAM) deployment: VPC/security groups, RDS PostgreSQL 18.1 + PostGIS, ElastiCache for Valkey 9.1, MSK IAM, S3, ECR, Route 53 + ACM HTTPS, and 18 SSM Parameter Store parameters.
+  - Exact IAM roles/policies (task execution, task, infrastructure, and GitHub Actions OIDC deploy role).
+  - Field-by-field Express Mode wizard values, environment variables, Blue/Green target group operations, pricing calculator estimates, verification, and troubleshooting.
 - [**End-to-End Demo Guide & Offer Tracker (`../README.md#🎬-end-to-end-demo-guide-placing-an-order--delivery-offer-tracking`)**](../README.md#🎬-end-to-end-demo-guide-placing-an-order--delivery-offer-tracking)
   - Complete copy-paste Postman / cURL walkthrough from order placement to restaurant acceptance.
   - Multi-agent offer tracker CLI (`scripts/track_delivery_offers.py`) with Redis GEO heartbeats and live offer cards.

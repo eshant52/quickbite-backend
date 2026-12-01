@@ -1,0 +1,4 @@
+name: Quickbite Production
+values:
+  - key: base_url
+    value: ''

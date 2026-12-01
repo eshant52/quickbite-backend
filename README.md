@@ -525,7 +525,8 @@ For in-depth architectural guides and developer specifications, consult the [`do
 * [**REST API Reference & Security Matrix (`docs/api-guide.md`)**](docs/api-guide.md) — Comprehensive guide to all 35+ REST controllers.
 * [**Dispatch Engine & Geospatial Routing (`docs/dispatch-and-routing.md`)**](docs/dispatch-and-routing.md) — Concentric dispatch, Redis GEO, and OSRM routing.
 * [**Payments & Automated Reconciliation (`docs/payments-and-reconciliation.md`)**](docs/payments-and-reconciliation.md) — Razorpay integration, webhooks, and multi-attempt reconciliation.
-* [**Installation & Environment Setup (`docs/installation.md`)**](docs/installation.md) — Detailed deployment and setup instructions.
+* [**Installation & Environment Setup (`docs/installation.md`)**](docs/installation.md) — Detailed local development and environment setup instructions.
+* [**AWS Production Deployment Guide (`docs/deployment.md`)**](docs/deployment.md) — End-to-end AWS ECS Express Mode (`arm64`), RDS, ElastiCache Valkey, MSK IAM, S3, SSM, Route 53/ACM, and GitHub OIDC guide.
 * [**Client JWT & Session Integration Guide (`docs/jwt.md`)**](docs/jwt.md) — Guide for frontend and mobile client authentication.
 * [**Authentication & Session Architecture (`docs/authentication.md`)**](docs/authentication.md) — Deep dive into dual tokens and family rotation.
 
@@ -545,6 +546,7 @@ For in-depth architectural guides and developer specifications, consult the [`do
 - [x] **Multi-Tier Routing Gateway** (Local native OSRM on port 5001 + Mapbox fallback + Haversine fallback)
 - [x] **AWS S3 File Storage** (Presigned PUT URLs for direct client uploads with 10-minute expiry)
 - [x] **Reviews & Automatic Ratings** (Kafka-driven restaurant rating and review count recalculation)
+- [x] **AWS Cloud Production Deployment & CI/CD** (ECS Express Mode `arm64`, RDS PostgreSQL 18.1 + PostGIS, ElastiCache Valkey 9.1, MSK IAM, S3, SSM Parameter Store, Route 53 + ACM, and GitHub Actions OIDC)
 - [x] **Comprehensive Test Suite** (102 test classes / 574 tests across all domains covering unit, controller, and integration flows)
 - [ ] WebSocket / SSE live order tracking updates for customer frontend
 - [ ] Push notification gateway integration (Firebase Cloud Messaging / Apple APNs)

@@ -9,7 +9,7 @@ This document provides a comprehensive architectural analysis of the `com.quickb
 QuickBite implements a **Hybrid Stateful-Session / Stateless-Token Authentication System** built on **Spring Boot 4.1.0**, **Java 25**, **Spring Security 6+**, **PostgreSQL 18**, and **Redis 8 / Redisson**.
 
 ### Architectural Pillars
-* **Self-Issued Asymmetric JWTs**: Acts as its own OAuth 2.0 Authorization Server and Resource Server using 2048-bit RSA key pairs (`private.pem` and `public.pem`), supporting both local resource URIs and raw PEM injection from AWS Secrets Manager.
+* **Self-Issued Asymmetric JWTs**: Acts as its own OAuth 2.0 Authorization Server and Resource Server using 2048-bit RSA key pairs (`private.pem` and `public.pem`), supporting both local resource URIs and raw PEM injection from AWS Systems Manager (SSM) Parameter Store (`JWT_SECRET` / `JWT_PUBLIC_KEY`).
 * **Dual JWT Segregation**: Strictly isolates business API access (`aud: quickbite-api`, `type: access`, 15m TTL) from concurrent session challenge resolution (`aud: quickbite-auth`, `type: session-limit`, 5m TTL).
 * **Client-Aware Hybrid Refresh Token Transport**:
   * **`WEB_BROWSER` (`X-Client-Type: web_browser`)**: Refresh tokens are transported exclusively via `HttpOnly`, `Secure`, `SameSite=Strict` cookies (`qb_refresh_token`) and stripped (`null`) from JSON response bodies to neutralize XSS token theft.

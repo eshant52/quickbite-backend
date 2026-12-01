@@ -82,7 +82,7 @@ openssl rsa -in src/main/resources/certs/private.pem -pubout -out src/main/resou
 ```
 
 > [!CAUTION]
-> Never commit `private.pem` to source control. In production environments, load the private key via the `JWT_SECRET` environment variable or AWS Secrets Manager.
+> Never commit `private.pem` to source control. In production environments, inject `JWT_SECRET` and `JWT_PUBLIC_KEY` via AWS Systems Manager (SSM) Parameter Store (`SecureString`), as documented in the [AWS Deployment Guide](deployment.md).
 
 ---
 
